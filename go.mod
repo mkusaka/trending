@@ -6,7 +6,7 @@ toolchain go1.27.4
 
 require (
 	github.com/gorilla/feeds v1.2.0
-	github.com/mmcdole/gofeed v1.6.0
+	github.com/mmcdole/gofeed v1.7.0
 	github.com/motemen/go-loghttp v0.0.0-20231107055348-29ae44b293f4
 	github.com/pkg/errors v0.9.1
 )
