@@ -3540,360 +3540,6 @@
     "language": "zap"
   },
   {
-    "logged": "2026-09-16T05:29:38Z",
-    "uri": "https://github.com/Homebrew/BrewUI",
-    "period": "daily",
-    "language": "all"
-  },
-  {
-    "logged": "2026-09-16T05:29:38Z",
-    "uri": "https://github.com/alphaXiv/OpenResearch",
-    "period": "daily",
-    "language": "all"
-  },
-  {
-    "logged": "2026-09-16T05:29:38Z",
-    "uri": "https://github.com/NationalSecurityAgency/ghidra",
-    "period": "daily",
-    "language": "all"
-  },
-  {
-    "logged": "2026-09-16T05:30:57Z",
-    "uri": "https://github.com/musescore/MuseScore",
-    "period": "daily",
-    "language": "c++"
-  },
-  {
-    "logged": "2026-09-16T05:35:54Z",
-    "uri": "https://github.com/w3c/wai-website",
-    "period": "daily",
-    "language": "html"
-  },
-  {
-    "logged": "2026-09-16T05:36:59Z",
-    "uri": "https://github.com/LaurieWired/GhidraMCP",
-    "period": "daily",
-    "language": "java"
-  },
-  {
-    "logged": "2026-09-16T05:36:59Z",
-    "uri": "https://github.com/iflytek/astron-rpa",
-    "period": "daily",
-    "language": "java"
-  },
-  {
-    "logged": "2026-09-16T05:36:59Z",
-    "uri": "https://github.com/apache/skywalking",
-    "period": "daily",
-    "language": "java"
-  },
-  {
-    "logged": "2026-09-16T05:37:26Z",
-    "uri": "https://github.com/JoeanAmier/TikTokDownloader",
-    "period": "daily",
-    "language": "javascript"
-  },
-  {
-    "logged": "2026-09-16T05:37:26Z",
-    "uri": "https://github.com/xuanyustudio/LocalMiniDrama",
-    "period": "daily",
-    "language": "javascript"
-  },
-  {
-    "logged": "2026-09-16T05:41:59Z",
-    "uri": "https://github.com/firefly-iii/firefly-iii",
-    "period": "daily",
-    "language": "php"
-  },
-  {
-    "logged": "2026-09-16T05:41:59Z",
-    "uri": "https://github.com/larastan/larastan",
-    "period": "daily",
-    "language": "php"
-  },
-  {
-    "logged": "2026-09-16T05:41:59Z",
-    "uri": "https://github.com/modelcontextprotocol/php-sdk",
-    "period": "daily",
-    "language": "php"
-  },
-  {
-    "logged": "2026-09-16T05:43:14Z",
-    "uri": "https://github.com/MG1937/ASC",
-    "period": "daily",
-    "language": "python"
-  },
-  {
-    "logged": "2026-09-16T05:43:14Z",
-    "uri": "https://github.com/roboflow/supervision",
-    "period": "daily",
-    "language": "python"
-  },
-  {
-    "logged": "2026-09-16T05:43:14Z",
-    "uri": "https://github.com/Jeffallan/claude-skills",
-    "period": "daily",
-    "language": "python"
-  },
-  {
-    "logged": "2026-09-16T05:43:56Z",
-    "uri": "https://github.com/openfoodfoundation/openfoodnetwork",
-    "period": "daily",
-    "language": "ruby"
-  },
-  {
-    "logged": "2026-09-16T05:43:56Z",
-    "uri": "https://github.com/carrierwaveuploader/carrierwave",
-    "period": "daily",
-    "language": "ruby"
-  },
-  {
-    "logged": "2026-09-16T05:31:00Z",
-    "uri": "https://github.com/microsoft/PowerToys",
-    "period": "daily",
-    "language": "c"
-  },
-  {
-    "logged": "2026-09-16T05:31:00Z",
-    "uri": "https://github.com/InterceptSuite/ProxyBridge",
-    "period": "daily",
-    "language": "c"
-  },
-  {
-    "logged": "2026-09-16T05:31:00Z",
-    "uri": "https://github.com/luka-dev/mib2q-carplay-rgi",
-    "period": "daily",
-    "language": "c"
-  },
-  {
-    "logged": "2026-09-16T05:31:01Z",
-    "uri": "https://github.com/elsa-workflows/elsa-core",
-    "period": "daily",
-    "language": "c%23"
-  },
-  {
-    "logged": "2026-09-16T05:31:01Z",
-    "uri": "https://github.com/abpframework/abp",
-    "period": "daily",
-    "language": "c%23"
-  },
-  {
-    "logged": "2026-09-16T05:30:58Z",
-    "uri": "https://github.com/cpm-cmake/CPM.cmake",
-    "period": "daily",
-    "language": "cmake"
-  },
-  {
-    "logged": "2026-09-16T05:31:47Z",
-    "uri": "https://github.com/thewhiteh4t/seeker",
-    "period": "daily",
-    "language": "css"
-  },
-  {
-    "logged": "2026-09-16T05:32:31Z",
-    "uri": "https://github.com/rrousselGit/riverpod",
-    "period": "daily",
-    "language": "dart"
-  },
-  {
-    "logged": "2026-09-16T05:32:56Z",
-    "uri": "https://github.com/zoedsoupe/anubis-mcp",
-    "period": "daily",
-    "language": "elixir"
-  },
-  {
-    "logged": "2026-09-16T05:33:35Z",
-    "uri": "https://github.com/MetOffice/lfric_core",
-    "period": "daily",
-    "language": "fortran"
-  },
-  {
-    "logged": "2026-09-16T05:34:23Z",
-    "uri": "https://github.com/patriciogonzalezvivo/thebookofshaders",
-    "period": "daily",
-    "language": "glsl"
-  },
-  {
-    "logged": "2026-09-16T05:35:31Z",
-    "uri": "https://github.com/goharbor/harbor",
-    "period": "daily",
-    "language": "go"
-  },
-  {
-    "logged": "2026-09-16T05:35:31Z",
-    "uri": "https://github.com/e2b-dev/runtime",
-    "period": "daily",
-    "language": "go"
-  },
-  {
-    "logged": "2026-09-16T05:35:00Z",
-    "uri": "https://github.com/github-aws-runners/terraform-aws-github-runner",
-    "period": "daily",
-    "language": "hcl"
-  },
-  {
-    "logged": "2026-09-16T05:35:00Z",
-    "uri": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
-    "period": "daily",
-    "language": "hcl"
-  },
-  {
-    "logged": "2026-09-16T05:37:29Z",
-    "uri": "https://github.com/karpathy/nn-zero-to-hero",
-    "period": "daily",
-    "language": "jupyter-notebook"
-  },
-  {
-    "logged": "2026-09-16T05:37:22Z",
-    "uri": "https://github.com/bjzhou/PhotonCamera",
-    "period": "daily",
-    "language": "kotlin"
-  },
-  {
-    "logged": "2026-09-16T05:37:22Z",
-    "uri": "https://github.com/jellyfin/jellyfin-android",
-    "period": "daily",
-    "language": "kotlin"
-  },
-  {
-    "logged": "2026-09-16T05:37:02Z",
-    "uri": "https://github.com/leanprover-community/physlib",
-    "period": "daily",
-    "language": "lean"
-  },
-  {
-    "logged": "2026-09-16T05:38:23Z",
-    "uri": "https://github.com/EllesmereGaming/EllesmereUI",
-    "period": "daily",
-    "language": "lua"
-  },
-  {
-    "logged": "2026-09-16T05:37:57Z",
-    "uri": "https://github.com/LibreELEC/LibreELEC.tv",
-    "period": "daily",
-    "language": "makefile"
-  },
-  {
-    "logged": "2026-09-16T05:39:50Z",
-    "uri": "https://github.com/nix-darwin/nix-darwin",
-    "period": "daily",
-    "language": "nix"
-  },
-  {
-    "logged": "2026-09-16T05:40:23Z",
-    "uri": "https://github.com/AFNetworking/AFNetworking",
-    "period": "daily",
-    "language": "objective-c"
-  },
-  {
-    "logged": "2026-09-16T05:41:26Z",
-    "uri": "https://github.com/exiftool/exiftool",
-    "period": "daily",
-    "language": "perl"
-  },
-  {
-    "logged": "2026-09-16T05:41:58Z",
-    "uri": "https://github.com/mandiant/flare-vm",
-    "period": "daily",
-    "language": "powershell"
-  },
-  {
-    "logged": "2026-09-16T05:41:58Z",
-    "uri": "https://github.com/Azure/Microsoft-Defender-for-Cloud",
-    "period": "daily",
-    "language": "powershell"
-  },
-  {
-    "logged": "2026-09-16T05:41:58Z",
-    "uri": "https://github.com/cisagov/ScubaGear",
-    "period": "daily",
-    "language": "powershell"
-  },
-  {
-    "logged": "2026-09-16T05:44:21Z",
-    "uri": "https://github.com/RightNow-AI/openfang",
-    "period": "daily",
-    "language": "rust"
-  },
-  {
-    "logged": "2026-09-16T05:44:21Z",
-    "uri": "https://github.com/cjpais/Handy",
-    "period": "daily",
-    "language": "rust"
-  },
-  {
-    "logged": "2026-09-16T05:43:55Z",
-    "uri": "https://github.com/scalapb/ScalaPB",
-    "period": "daily",
-    "language": "scala"
-  },
-  {
-    "logged": "2026-09-16T05:43:49Z",
-    "uri": "https://github.com/qdrant/landing_page",
-    "period": "daily",
-    "language": "scss"
-  },
-  {
-    "logged": "2026-09-16T05:44:23Z",
-    "uri": "https://github.com/pharo-project/pharo",
-    "period": "daily",
-    "language": "smalltalk"
-  },
-  {
-    "logged": "2026-09-16T05:46:06Z",
-    "uri": "https://github.com/ZimengXiong/winmux",
-    "period": "daily",
-    "language": "swift"
-  },
-  {
-    "logged": "2026-09-16T05:46:06Z",
-    "uri": "https://github.com/XcodesOrg/XcodesApp",
-    "period": "daily",
-    "language": "swift"
-  },
-  {
-    "logged": "2026-09-16T05:46:06Z",
-    "uri": "https://github.com/XcodesOrg/xcodes",
-    "period": "daily",
-    "language": "swift"
-  },
-  {
-    "logged": "2026-09-16T05:45:28Z",
-    "uri": "https://github.com/chipsalliance/Cores-VeeR-EH1",
-    "period": "daily",
-    "language": "systemverilog"
-  },
-  {
-    "logged": "2026-09-16T05:46:02Z",
-    "uri": "https://github.com/libretro/docs",
-    "period": "daily",
-    "language": "tex"
-  },
-  {
-    "logged": "2026-09-16T05:46:58Z",
-    "uri": "https://github.com/ItzCrazyKns/Vane",
-    "period": "daily",
-    "language": "typescript"
-  },
-  {
-    "logged": "2026-09-16T05:46:58Z",
-    "uri": "https://github.com/immich-app/immich",
-    "period": "daily",
-    "language": "typescript"
-  },
-  {
-    "logged": "2026-09-16T05:46:58Z",
-    "uri": "https://github.com/CodeWithCJ/SparkyFitness",
-    "period": "daily",
-    "language": "typescript"
-  },
-  {
-    "logged": "2026-09-16T05:48:03Z",
-    "uri": "https://github.com/kewuaa/kwm",
-    "period": "daily",
-    "language": "zig"
-  },
-  {
     "logged": "2026-09-17T05:39:12Z",
     "uri": "https://github.com/cloudflare/security-audit-skill",
     "period": "daily",
@@ -48208,5 +47854,569 @@
     "uri": "https://github.com/ddalcu/mlx-serve",
     "period": "daily",
     "language": "zig"
+  },
+  {
+    "logged": "2026-12-16T12:04:56Z",
+    "uri": "https://github.com/openai/plugins",
+    "period": "daily",
+    "language": "all"
+  },
+  {
+    "logged": "2026-12-16T12:04:56Z",
+    "uri": "https://github.com/danieldaeschle/rusty-teams",
+    "period": "daily",
+    "language": "all"
+  },
+  {
+    "logged": "2026-12-16T12:04:56Z",
+    "uri": "https://github.com/shanraisshan/claude-code-best-practice",
+    "period": "daily",
+    "language": "all"
+  },
+  {
+    "logged": "2026-12-16T12:02:05Z",
+    "uri": "https://github.com/xiaobaigroup/ClashBox",
+    "period": "daily",
+    "language": "unknown"
+  },
+  {
+    "logged": "2026-12-16T12:02:05Z",
+    "uri": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
+    "period": "daily",
+    "language": "unknown"
+  },
+  {
+    "logged": "2026-12-16T12:02:05Z",
+    "uri": "https://github.com/jassics/security-study-plan",
+    "period": "daily",
+    "language": "unknown"
+  },
+  {
+    "logged": "2026-12-16T12:06:26Z",
+    "uri": "https://github.com/ERGO-Code/HiGHS",
+    "period": "daily",
+    "language": "c++"
+  },
+  {
+    "logged": "2026-12-16T12:06:26Z",
+    "uri": "https://github.com/vpinball/vpinball",
+    "period": "daily",
+    "language": "c++"
+  },
+  {
+    "logged": "2026-12-16T12:06:26Z",
+    "uri": "https://github.com/guillaumeblanc/ozz-animation",
+    "period": "daily",
+    "language": "c++"
+  },
+  {
+    "logged": "2026-12-16T12:12:29Z",
+    "uri": "https://github.com/deanpeters/Product-Manager-Skills",
+    "period": "daily",
+    "language": "html"
+  },
+  {
+    "logged": "2026-12-16T12:13:08Z",
+    "uri": "https://github.com/WebGoat/WebGoat",
+    "period": "daily",
+    "language": "java"
+  },
+  {
+    "logged": "2026-12-16T12:13:08Z",
+    "uri": "https://github.com/terrakube-io/terrakube",
+    "period": "daily",
+    "language": "java"
+  },
+  {
+    "logged": "2026-12-16T12:13:08Z",
+    "uri": "https://github.com/zaproxy/zaproxy",
+    "period": "daily",
+    "language": "java"
+  },
+  {
+    "logged": "2026-12-16T12:13:46Z",
+    "uri": "https://github.com/jonobr1/two.js",
+    "period": "daily",
+    "language": "javascript"
+  },
+  {
+    "logged": "2026-12-16T12:13:46Z",
+    "uri": "https://github.com/mattdesl/gifenc",
+    "period": "daily",
+    "language": "javascript"
+  },
+  {
+    "logged": "2026-12-16T12:13:46Z",
+    "uri": "https://github.com/DefiLlama/DefiLlama-Adapters",
+    "period": "daily",
+    "language": "javascript"
+  },
+  {
+    "logged": "2026-12-16T12:18:04Z",
+    "uri": "https://github.com/opencart/opencart",
+    "period": "daily",
+    "language": "php"
+  },
+  {
+    "logged": "2026-12-16T12:18:04Z",
+    "uri": "https://github.com/predis/predis",
+    "period": "daily",
+    "language": "php"
+  },
+  {
+    "logged": "2026-12-16T12:18:04Z",
+    "uri": "https://github.com/laravel/ai",
+    "period": "daily",
+    "language": "php"
+  },
+  {
+    "logged": "2026-12-16T12:19:12Z",
+    "uri": "https://github.com/wagtail/wagtail",
+    "period": "daily",
+    "language": "python"
+  },
+  {
+    "logged": "2026-12-16T12:19:12Z",
+    "uri": "https://github.com/commaai/openpilot",
+    "period": "daily",
+    "language": "python"
+  },
+  {
+    "logged": "2026-12-16T12:19:12Z",
+    "uri": "https://github.com/Zie619/n8n-workflows",
+    "period": "daily",
+    "language": "python"
+  },
+  {
+    "logged": "2026-12-16T12:20:05Z",
+    "uri": "https://github.com/jekyll/jekyll",
+    "period": "daily",
+    "language": "ruby"
+  },
+  {
+    "logged": "2026-12-16T12:20:05Z",
+    "uri": "https://github.com/wpscanteam/wpscan",
+    "period": "daily",
+    "language": "ruby"
+  },
+  {
+    "logged": "2026-12-16T12:20:05Z",
+    "uri": "https://github.com/ManageIQ/manageiq-ui-classic",
+    "period": "daily",
+    "language": "ruby"
+  },
+  {
+    "logged": "2026-12-16T12:02:58Z",
+    "uri": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+    "period": "daily",
+    "language": "assembly"
+  },
+  {
+    "logged": "2026-12-16T12:03:07Z",
+    "uri": "https://github.com/satnaing/astro-paper",
+    "period": "daily",
+    "language": "astro"
+  },
+  {
+    "logged": "2026-12-16T12:03:07Z",
+    "uri": "https://github.com/sacridini/Awesome-Geospatial",
+    "period": "daily",
+    "language": "astro"
+  },
+  {
+    "logged": "2026-12-16T12:03:39Z",
+    "uri": "https://github.com/ballerina-platform/ballerina-lang",
+    "period": "daily",
+    "language": "ballerina"
+  },
+  {
+    "logged": "2026-12-16T12:04:43Z",
+    "uri": "https://github.com/qualcomm-linux/meta-qcom",
+    "period": "daily",
+    "language": "bitbake"
+  },
+  {
+    "logged": "2026-12-16T12:06:16Z",
+    "uri": "https://github.com/PureDarwin/PureDarwin",
+    "period": "daily",
+    "language": "c"
+  },
+  {
+    "logged": "2026-12-16T12:06:16Z",
+    "uri": "https://github.com/X-F1REBALL-X/HearBridge-PS5",
+    "period": "daily",
+    "language": "c"
+  },
+  {
+    "logged": "2026-12-16T12:06:16Z",
+    "uri": "https://github.com/karpathy/llama2.c",
+    "period": "daily",
+    "language": "c"
+  },
+  {
+    "logged": "2026-12-16T12:06:21Z",
+    "uri": "https://github.com/Zaneris/passenger",
+    "period": "daily",
+    "language": "c%23"
+  },
+  {
+    "logged": "2026-12-16T12:06:21Z",
+    "uri": "https://github.com/Facepunch/sbox-mounts",
+    "period": "daily",
+    "language": "c%23"
+  },
+  {
+    "logged": "2026-12-16T12:06:21Z",
+    "uri": "https://github.com/File-New-Project/EarTrumpet",
+    "period": "daily",
+    "language": "c%23"
+  },
+  {
+    "logged": "2026-12-16T12:06:57Z",
+    "uri": "https://github.com/KiCad/kicad-footprints",
+    "period": "daily",
+    "language": "cmake"
+  },
+  {
+    "logged": "2026-12-16T12:06:57Z",
+    "uri": "https://github.com/arsenm/sanitizers-cmake",
+    "period": "daily",
+    "language": "cmake"
+  },
+  {
+    "logged": "2026-12-16T12:07:54Z",
+    "uri": "https://github.com/mingw-w64/mingw-w64.github.io",
+    "period": "daily",
+    "language": "css"
+  },
+  {
+    "logged": "2026-12-16T12:07:54Z",
+    "uri": "https://github.com/jxl-community/jxl-community.github.io",
+    "period": "daily",
+    "language": "css"
+  },
+  {
+    "logged": "2026-12-16T12:07:58Z",
+    "uri": "https://github.com/dlang/dmd",
+    "period": "daily",
+    "language": "d"
+  },
+  {
+    "logged": "2026-12-16T12:08:31Z",
+    "uri": "https://github.com/jonataslaw/getx",
+    "period": "daily",
+    "language": "dart"
+  },
+  {
+    "logged": "2026-12-16T12:08:28Z",
+    "uri": "https://github.com/citadel-station/citadel-main",
+    "period": "daily",
+    "language": "dm"
+  },
+  {
+    "logged": "2026-12-16T12:08:52Z",
+    "uri": "https://github.com/eltociear/awesome-molt-ecosystem",
+    "period": "daily",
+    "language": "dockerfile"
+  },
+  {
+    "logged": "2026-12-16T12:09:01Z",
+    "uri": "https://github.com/phoenixframework/phoenix_live_view",
+    "period": "daily",
+    "language": "elixir"
+  },
+  {
+    "logged": "2026-12-16T12:09:40Z",
+    "uri": "https://github.com/MetOffice/lfric_core",
+    "period": "daily",
+    "language": "fortran"
+  },
+  {
+    "logged": "2026-12-16T12:11:09Z",
+    "uri": "https://github.com/grafana/grafana",
+    "period": "daily",
+    "language": "go"
+  },
+  {
+    "logged": "2026-12-16T12:11:09Z",
+    "uri": "https://github.com/sirupsen/logrus",
+    "period": "daily",
+    "language": "go"
+  },
+  {
+    "logged": "2026-12-16T12:11:09Z",
+    "uri": "https://github.com/misakano7545/workbuddy2api-panel",
+    "period": "daily",
+    "language": "go"
+  },
+  {
+    "logged": "2026-12-16T12:11:55Z",
+    "uri": "https://github.com/cpdx4/RDPWrapKit",
+    "period": "daily",
+    "language": "inno-setup"
+  },
+  {
+    "logged": "2026-12-16T12:12:38Z",
+    "uri": "https://github.com/CliMA/Oceananigans.jl",
+    "period": "daily",
+    "language": "julia"
+  },
+  {
+    "logged": "2026-12-16T12:13:24Z",
+    "uri": "https://github.com/SakanaAI/AI-Scientist",
+    "period": "daily",
+    "language": "jupyter-notebook"
+  },
+  {
+    "logged": "2026-12-16T12:13:59Z",
+    "uri": "https://github.com/CluvexStudio/ZedSecure",
+    "period": "daily",
+    "language": "kotlin"
+  },
+  {
+    "logged": "2026-12-16T12:13:59Z",
+    "uri": "https://github.com/Fate-Grand-Automata/FGA",
+    "period": "daily",
+    "language": "kotlin"
+  },
+  {
+    "logged": "2026-12-16T12:13:59Z",
+    "uri": "https://github.com/JetBrains/kotlin",
+    "period": "daily",
+    "language": "kotlin"
+  },
+  {
+    "logged": "2026-12-16T12:13:24Z",
+    "uri": "https://github.com/leanprover/lean-kernel-arena",
+    "period": "daily",
+    "language": "lean"
+  },
+  {
+    "logged": "2026-12-16T12:14:43Z",
+    "uri": "https://github.com/nvim-lua/kickstart.nvim",
+    "period": "daily",
+    "language": "lua"
+  },
+  {
+    "logged": "2026-12-16T12:14:24Z",
+    "uri": "https://github.com/LibreELEC/LibreELEC.tv",
+    "period": "daily",
+    "language": "makefile"
+  },
+  {
+    "logged": "2026-12-16T12:14:33Z",
+    "uri": "https://github.com/searxng/searx-instances-uptime",
+    "period": "daily",
+    "language": "markdown"
+  },
+  {
+    "logged": "2026-12-16T12:16:05Z",
+    "uri": "https://github.com/nix-darwin/nix-darwin",
+    "period": "daily",
+    "language": "nix"
+  },
+  {
+    "logged": "2026-12-16T12:16:13Z",
+    "uri": "https://github.com/GoogleChrome/web.dev",
+    "period": "daily",
+    "language": "nunjucks"
+  },
+  {
+    "logged": "2026-12-16T12:16:40Z",
+    "uri": "https://github.com/AFNetworking/AFNetworking",
+    "period": "daily",
+    "language": "objective-c"
+  },
+  {
+    "logged": "2026-12-16T12:16:35Z",
+    "uri": "https://github.com/cristicretu/diri",
+    "period": "daily",
+    "language": "odin"
+  },
+  {
+    "logged": "2026-12-16T12:16:35Z",
+    "uri": "https://github.com/DanielGavin/ols",
+    "period": "daily",
+    "language": "odin"
+  },
+  {
+    "logged": "2026-12-16T12:16:43Z",
+    "uri": "https://github.com/Azure/azure-policy",
+    "period": "daily",
+    "language": "open-policy-agent"
+  },
+  {
+    "logged": "2026-12-16T12:17:38Z",
+    "uri": "https://github.com/exiftool/exiftool",
+    "period": "daily",
+    "language": "perl"
+  },
+  {
+    "logged": "2026-12-16T12:17:38Z",
+    "uri": "https://github.com/OpenKore/openkore",
+    "period": "daily",
+    "language": "perl"
+  },
+  {
+    "logged": "2026-12-16T12:18:15Z",
+    "uri": "https://github.com/cisagov/ScubaGear",
+    "period": "daily",
+    "language": "powershell"
+  },
+  {
+    "logged": "2026-12-16T12:18:15Z",
+    "uri": "https://github.com/microsoft/work-iq",
+    "period": "daily",
+    "language": "powershell"
+  },
+  {
+    "logged": "2026-12-16T12:18:15Z",
+    "uri": "https://github.com/KopterBuzz/NOMNOM",
+    "period": "daily",
+    "language": "powershell"
+  },
+  {
+    "logged": "2026-12-16T12:18:38Z",
+    "uri": "https://github.com/rstudio/shiny",
+    "period": "daily",
+    "language": "r"
+  },
+  {
+    "logged": "2026-12-16T12:20:39Z",
+    "uri": "https://github.com/danieldaeschle/rusty-teams",
+    "period": "daily",
+    "language": "rust"
+  },
+  {
+    "logged": "2026-12-16T12:20:39Z",
+    "uri": "https://github.com/ardia-browser/ardia",
+    "period": "daily",
+    "language": "rust"
+  },
+  {
+    "logged": "2026-12-16T12:20:39Z",
+    "uri": "https://github.com/CapSoftware/Cap",
+    "period": "daily",
+    "language": "rust"
+  },
+  {
+    "logged": "2026-12-16T12:20:02Z",
+    "uri": "https://github.com/chipsalliance/rocket-chip",
+    "period": "daily",
+    "language": "scala"
+  },
+  {
+    "logged": "2026-12-16T12:20:02Z",
+    "uri": "https://github.com/gitbucket/gitbucket",
+    "period": "daily",
+    "language": "scala"
+  },
+  {
+    "logged": "2026-12-16T12:19:55Z",
+    "uri": "https://github.com/opensubsonic/opensubsonic.github.io",
+    "period": "daily",
+    "language": "scss"
+  },
+  {
+    "logged": "2026-12-16T12:19:55Z",
+    "uri": "https://github.com/conventional-commits/conventionalcommits.org",
+    "period": "daily",
+    "language": "scss"
+  },
+  {
+    "logged": "2026-12-16T12:21:12Z",
+    "uri": "https://github.com/openshift/release",
+    "period": "daily",
+    "language": "shell"
+  },
+  {
+    "logged": "2026-12-16T12:21:12Z",
+    "uri": "https://github.com/void-linux/void-packages",
+    "period": "daily",
+    "language": "shell"
+  },
+  {
+    "logged": "2026-12-16T12:21:12Z",
+    "uri": "https://github.com/quickemu-project/quickemu",
+    "period": "daily",
+    "language": "shell"
+  },
+  {
+    "logged": "2026-12-16T12:22:13Z",
+    "uri": "https://github.com/apple/container",
+    "period": "daily",
+    "language": "swift"
+  },
+  {
+    "logged": "2026-12-16T12:22:13Z",
+    "uri": "https://github.com/openclaw/Peekaboo",
+    "period": "daily",
+    "language": "swift"
+  },
+  {
+    "logged": "2026-12-16T12:22:13Z",
+    "uri": "https://github.com/omlahore/RemoveMacAI",
+    "period": "daily",
+    "language": "swift"
+  },
+  {
+    "logged": "2026-12-16T12:22:06Z",
+    "uri": "https://github.com/jdblischak/git-for-science",
+    "period": "daily",
+    "language": "tex"
+  },
+  {
+    "logged": "2026-12-16T12:22:06Z",
+    "uri": "https://github.com/exacity/deeplearningbook-chinese",
+    "period": "daily",
+    "language": "tex"
+  },
+  {
+    "logged": "2026-12-16T12:22:06Z",
+    "uri": "https://github.com/TsinghuaC3I/Awesome-RL-for-LRMs",
+    "period": "daily",
+    "language": "tex"
+  },
+  {
+    "logged": "2026-12-16T12:23:15Z",
+    "uri": "https://github.com/jitsi/jitsi-meet",
+    "period": "daily",
+    "language": "typescript"
+  },
+  {
+    "logged": "2026-12-16T12:23:15Z",
+    "uri": "https://github.com/ionic-team/ionic-framework",
+    "period": "daily",
+    "language": "typescript"
+  },
+  {
+    "logged": "2026-12-16T12:23:15Z",
+    "uri": "https://github.com/sqfcyily/deva",
+    "period": "daily",
+    "language": "typescript"
+  },
+  {
+    "logged": "2026-12-16T12:23:11Z",
+    "uri": "https://github.com/fatih/vim-go",
+    "period": "daily",
+    "language": "vim-script"
+  },
+  {
+    "logged": "2026-12-16T12:23:23Z",
+    "uri": "https://github.com/mainsail-crew/mainsail",
+    "period": "daily",
+    "language": "vue"
+  },
+  {
+    "logged": "2026-12-16T12:23:23Z",
+    "uri": "https://github.com/yangzongzhuan/RuoYi-Vue3",
+    "period": "daily",
+    "language": "vue"
+  },
+  {
+    "logged": "2026-12-16T12:24:03Z",
+    "uri": "https://github.com/Neo23x0/signature-base",
+    "period": "daily",
+    "language": "yara"
   }
 ]
