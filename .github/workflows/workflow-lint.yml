@@ -69,7 +69,7 @@ jobs:
       - name: Download arbitre
         env:
           # renovate: datasource=github-releases depName=jdx/arbitre
-          ARBITRE_VERSION: v3.1.0
+          ARBITRE_VERSION: v3.2.0
         run: |
           cd "$(mktemp -d "$RUNNER_TEMP/arbitre.XXXXXX")"
           archive="arbitre_${ARBITRE_VERSION#v}_linux_amd64.tar.gz"
